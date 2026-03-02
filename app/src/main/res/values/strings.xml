@@ -1,6 +1,39 @@
 <resources>
-    <string name="app_name">HelloAndroid</string>
+    <string name="app_name">TetrisAuth</string>
+    <string name="game_title">俄罗斯方块</string>
 
-    <string name="hello_world">Hello world!</string>
-    <string name="action_settings">Settings</string>
+    <string name="login_title">账号登录 / 注册</string>
+    <string name="login_required">请先登录后开始游戏</string>
+    <string name="checking_login_status">正在检查登录状态...</string>
+    <string name="server_unreachable">无法连接后端服务，请确认服务是否启动</string>
+    <string name="login_success">登录成功，开始游戏</string>
+
+    <string name="username_hint">用户名（至少3位）</string>
+    <string name="password_hint">密码（至少6位）</string>
+    <string name="username_too_short">用户名至少 3 位</string>
+    <string name="password_too_short">密码至少 6 位</string>
+    <string name="login_button">登录</string>
+    <string name="register_button">注册</string>
+    <string name="logging_in">登录中...</string>
+    <string name="registering">注册中...</string>
+    <string name="action_settings">设置</string>
+
+    <string name="welcome_user">欢迎，%1$s</string>
+    <string name="welcome_default">欢迎</string>
+    <string name="welcome_player">欢迎，玩家</string>
+    <string name="score_default">分数：0</string>
+    <string name="score_value">分数：%1$d</string>
+    <string name="game_running">游戏进行中</string>
+    <string name="game_paused">已暂停</string>
+    <string name="game_over">游戏结束</string>
+    <string name="game_over_score">游戏结束，最终得分：%1$d</string>
+    <string name="logout_button">退出登录</string>
+    <string name="logout_success">已退出登录</string>
+
+    <string name="move_left">左移</string>
+    <string name="move_right">右移</string>
+    <string name="rotate">旋转</string>
+    <string name="soft_drop">下移</string>
+    <string name="hard_drop">速降</string>
+    <string name="restart">重新开始</string>
 </resources>
