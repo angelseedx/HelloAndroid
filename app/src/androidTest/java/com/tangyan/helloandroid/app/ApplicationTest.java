@@ -1,13 +1,21 @@
 package com.tangyan.helloandroid.app;
 
-import android.app.Application;
-import android.test.ApplicationTestCase;
+import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
 
-/**
- * <a href="http://d.android.com/tools/testing/testing_android.html">Testing Fundamentals</a>
- */
-public class ApplicationTest extends ApplicationTestCase<Application> {
-    public ApplicationTest() {
-        super(Application.class);
+import org.junit.Test;
+import org.junit.runner.RunWith;
+
+import static org.junit.Assert.assertEquals;
+
+@RunWith(AndroidJUnit4.class)
+public class ApplicationTest {
+
+    @Test
+    public void useAppContext() {
+        String packageName = InstrumentationRegistry.getInstrumentation()
+                .getTargetContext()
+                .getPackageName();
+        assertEquals("com.tangyan.helloandroid.app", packageName);
     }
 }
