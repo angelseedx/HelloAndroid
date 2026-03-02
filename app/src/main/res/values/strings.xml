@@ -20,6 +20,7 @@
 
     <string name="welcome_user">欢迎，%1$s</string>
     <string name="welcome_default">欢迎</string>
+    <string name="welcome_player">欢迎，玩家</string>
     <string name="score_default">分数：0</string>
     <string name="score_value">分数：%1$d</string>
     <string name="game_running">游戏进行中</string>
